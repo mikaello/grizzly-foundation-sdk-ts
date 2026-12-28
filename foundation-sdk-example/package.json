@@ -19,6 +19,6 @@
     "@mikaello/grizzly-foundation-sdk-ts": "file:./../"
   },
   "devDependencies": {
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
